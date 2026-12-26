@@ -30,6 +30,7 @@ docs = [
   "furo",
   "sphinx-copybutton",
   "sphinx-design",
+  "sphinx-llm",
   "sphinx-sitemap",
   "sphinxext-opengraph",
 ]
